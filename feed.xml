@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Cooking Brew: AI Recipes and the New American Palate</title>
+      <description>What’s hot in the kitchen...
+
+Good morning. We’ve cheffed up something special to get you through the end of the holiday weekend. So step into the kitchen for Cooking Brew, where we’ll be exploring how AI is trying to determine what’s for dinner, food trends to look out for next year, how Gen Z is spicing things up, whether unitaskers are worth it, and more. Bon appétit.
+
+https://www.morningbrew.com/issues/cooking-brew</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-11-29.m4a" length="9359672" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:12:48</itunes:duration>
+      <itunes:summary>What’s hot in the kitchen...
+
+Good morning. We’ve cheffed up something special to get you through the end of the holiday weekend. So step into the kitchen for Cooking Brew, where we’ll be exploring how AI is trying to determine what’s for dinner, food trends to look out for next year, how Gen Z is spicing things up, whether unitaskers are worth it, and more. Bon appétit.
+
+https://www.morningbrew.com/issues/cooking-brew</itunes:summary>
+    </item>
+    <item>
       <title>Traffic Brew: Why wider highways make traffic worse</title>
       <description>A topic you’re probably dealing with this weekend...
 
