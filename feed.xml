@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Out of pocket: Extreme Discounts and Military AI Power</title>
+      <description>Americans navigate a tricky holiday shopping season...
+
+G’morning. If you spent this weekend putting Christmas lights up, you weren’t too early. And if you haven’t strung any yet, you aren’t too late. This year’s Ipsos poll on the matter found that 28% of respondents planned to decorate between Friday and today, and another 23% will do so between Dec. 1 and Dec. 15. So, there’s still time to be normative.
+
+https://www.morningbrew.com/issues/out-of-pocket</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-11-30.m4a" length="10218431" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:13:59</itunes:duration>
+      <itunes:summary>Americans navigate a tricky holiday shopping season...
+
+G’morning. If you spent this weekend putting Christmas lights up, you weren’t too early. And if you haven’t strung any yet, you aren’t too late. This year’s Ipsos poll on the matter found that 28% of respondents planned to decorate between Friday and today, and another 23% will do so between Dec. 1 and Dec. 15. So, there’s still time to be normative.
+
+https://www.morningbrew.com/issues/out-of-pocket</itunes:summary>
+    </item>
+    <item>
       <title>Cooking Brew: AI Recipes and the New American Palate</title>
       <description>What’s hot in the kitchen...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/hes-back</description>
 Safe travels. If you thought you’d beat the holiday rush by leaving today, you’re in good company—it’s expected to be one of the busiest travel days of the holiday weekend, with AAA projecting that 81.5 million Americans will travel at least 50 miles from home between today and next Monday.
 
 https://www.morningbrew.com/issues/hes-back</itunes:summary>
-    </item>
-    <item>
-      <title>Flaky behavior: The Fragile Systems Behind Modern Life</title>
-      <description>Falling copper prices may be an economic indicator...
-
-Gobble gobble. If you haven’t already, it’s time to start thawing the turkey. It’s also time to rethink that fancy stuffing recipe. Everyone just wants the kind that comes in the box.
-
-https://www.morningbrew.com/issues/flaky-behavior</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-11-23.m4a" length="9276431" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:12:42</itunes:duration>
-      <itunes:summary>Falling copper prices may be an economic indicator...
-
-Gobble gobble. If you haven’t already, it’s time to start thawing the turkey. It’s also time to rethink that fancy stuffing recipe. Everyone just wants the kind that comes in the box.
-
-https://www.morningbrew.com/issues/flaky-behavior</itunes:summary>
     </item>
   </channel>
 </rss>
