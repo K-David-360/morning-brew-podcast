@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>A grill on the Hill: Nvidia Spy Scandal and AI Safety Pauses</title>
+      <description>Jensen Huang faces Congress...
+
+It’s a brand new day. Usually we bring you the news, but today we’ve got some of our own. Our referral program just got revamped to make it easier to get rewarded for sharing the Brew with the people you love (or even that coworker you just kind of tolerate—we don’t mind). The revamp means everyone’s count is back to zero today, so here’s how you get back in the game: refer five friends to our newsletter to earn an exclusive prize you can only get by sharing. See the new prizes and how it works here , or scroll to the bottom of this newsletter.
+
+https://www.morningbrew.com/issues/a-grill-on-the-hill</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-01.m4a" length="13236782" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:18:07</itunes:duration>
+      <itunes:summary>Jensen Huang faces Congress...
+
+It’s a brand new day. Usually we bring you the news, but today we’ve got some of our own. Our referral program just got revamped to make it easier to get rewarded for sharing the Brew with the people you love (or even that coworker you just kind of tolerate—we don’t mind). The revamp means everyone’s count is back to zero today, so here’s how you get back in the game: refer five friends to our newsletter to earn an exclusive prize you can only get by sharing. See the new prizes and how it works here , or scroll to the bottom of this newsletter.
+
+https://www.morningbrew.com/issues/a-grill-on-the-hill</itunes:summary>
+    </item>
+    <item>
       <title>Out of pocket: Extreme Discounts and Military AI Power</title>
       <description>Americans navigate a tricky holiday shopping season...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/another-one</description>
 Rise and shine! If you open your laptop tomorrow to find a morning brew, it’ll only be because you spilled coffee everywhere. We’ll be off on Thanksgiving Day to spend time with our families and fall asleep on the couch during the Eagles–Cowboys game.
 
 https://www.morningbrew.com/issues/another-one</itunes:summary>
-    </item>
-    <item>
-      <title>He's back: Nvidia Reinstates CEO After Chip Smuggling Scandal</title>
-      <description>Nvidia reinstates Jensen Huang as CEO...
-
-Safe travels. If you thought you’d beat the holiday rush by leaving today, you’re in good company—it’s expected to be one of the busiest travel days of the holiday weekend, with AAA projecting that 81.5 million Americans will travel at least 50 miles from home between today and next Monday.
-
-https://www.morningbrew.com/issues/hes-back</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-11-24.m4a" length="10379280" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:14:12</itunes:duration>
-      <itunes:summary>Nvidia reinstates Jensen Huang as CEO...
-
-Safe travels. If you thought you’d beat the holiday rush by leaving today, you’re in good company—it’s expected to be one of the busiest travel days of the holiday weekend, with AAA projecting that 81.5 million Americans will travel at least 50 miles from home between today and next Monday.
-
-https://www.morningbrew.com/issues/hes-back</itunes:summary>
     </item>
   </channel>
 </rss>
