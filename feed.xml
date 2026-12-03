@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Reshaping the US: Big Tech Pays for the Power Grid</title>
+      <description>Infrastructure buildouts are about to happen faster...
+
+Your Morning Brew Wrapped is here! You opened 315 emails, read 75 stories about how AI is changing things, and 15 about whether Jensen Huang was or was not the CEO of Nvidia that day. Your reading twin is the person one bathroom stall over. You both hop between stories about the data center buildout propping up the US economy and Punch the monkey.
+
+https://www.morningbrew.com/issues/reshaping-the-us</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-03.m4a" length="8682323" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:11:53</itunes:duration>
+      <itunes:summary>Infrastructure buildouts are about to happen faster...
+
+Your Morning Brew Wrapped is here! You opened 315 emails, read 75 stories about how AI is changing things, and 15 about whether Jensen Huang was or was not the CEO of Nvidia that day. Your reading twin is the person one bathroom stall over. You both hop between stories about the data center buildout propping up the US economy and Punch the monkey.
+
+https://www.morningbrew.com/issues/reshaping-the-us</itunes:summary>
+    </item>
+    <item>
       <title>Warren Buffett dies: Warren Buffett Dies as AI Demands Power</title>
       <description>The legendary billionaire investor was 96...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/latest</description>
 Happy Black Friday. Hope everyone had a great Thanksgiving and is ready for a day of popping Tums, lounging on the couch, and maybe, if you’re up for it, going for a Cousin Walk. But if you’re really adventurous, you’re probably reading this while in line at Best Buy.
 
 https://www.morningbrew.com/issues/latest</itunes:summary>
-    </item>
-    <item>
-      <title>Another one: Tidal Purges Millions of AI Songs</title>
-      <description>Trump to unveil new round of tariffs...
-
-Rise and shine! If you open your laptop tomorrow to find a morning brew, it’ll only be because you spilled coffee everywhere. We’ll be off on Thanksgiving Day to spend time with our families and fall asleep on the couch during the Eagles–Cowboys game.
-
-https://www.morningbrew.com/issues/another-one</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-11-26.m4a" length="9199630" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:12:35</itunes:duration>
-      <itunes:summary>Trump to unveil new round of tariffs...
-
-Rise and shine! If you open your laptop tomorrow to find a morning brew, it’ll only be because you spilled coffee everywhere. We’ll be off on Thanksgiving Day to spend time with our families and fall asleep on the couch during the Eagles–Cowboys game.
-
-https://www.morningbrew.com/issues/another-one</itunes:summary>
     </item>
   </channel>
 </rss>
