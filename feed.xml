@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Holiday Brew: Inside the Trillion Dollar Holiday Machine</title>
+      <description>All in a sleigh’s work…
+
+Good morning. Are your halls decked? Menorahs lit? If not, don’t fret, because we’re here with a special edition to prep you for the holidays. Below, you’ll find everything you need to know to enrich your holiday season, from a shopping rundown to travel trends to a primer on schools that teach people how to be mall Santas. Nestle up to the fire in your favorite jammies and come celebrate Holiday Brew with us.
+
+https://www.morningbrew.com/issues/holiday-brew</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-06.m4a" length="10007227" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:13:42</itunes:duration>
+      <itunes:summary>All in a sleigh’s work…
+
+Good morning. Are your halls decked? Menorahs lit? If not, don’t fret, because we’re here with a special edition to prep you for the holidays. Below, you’ll find everything you need to know to enrich your holiday season, from a shopping rundown to travel trends to a primer on schools that teach people how to be mall Santas. Nestle up to the fire in your favorite jammies and come celebrate Holiday Brew with us.
+
+https://www.morningbrew.com/issues/holiday-brew</itunes:summary>
+    </item>
+    <item>
       <title>23 hours a day: 23 Hour Stock Trading and Job Losses</title>
       <description>The market is embracing the night life...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/out-of-pocket</description>
 G’morning. If you spent this weekend putting Christmas lights up, you weren’t too early. And if you haven’t strung any yet, you aren’t too late. This year’s Ipsos poll on the matter found that 28% of respondents planned to decorate between Friday and today, and another 23% will do so between Dec. 1 and Dec. 15. So, there’s still time to be normative.
 
 https://www.morningbrew.com/issues/out-of-pocket</itunes:summary>
-    </item>
-    <item>
-      <title>Cooking Brew: AI Recipes and the New American Palate</title>
-      <description>What’s hot in the kitchen...
-
-Good morning. We’ve cheffed up something special to get you through the end of the holiday weekend. So step into the kitchen for Cooking Brew, where we’ll be exploring how AI is trying to determine what’s for dinner, food trends to look out for next year, how Gen Z is spicing things up, whether unitaskers are worth it, and more. Bon appétit.
-
-https://www.morningbrew.com/issues/cooking-brew</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-11-29.m4a" length="9359672" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:12:48</itunes:duration>
-      <itunes:summary>What’s hot in the kitchen...
-
-Good morning. We’ve cheffed up something special to get you through the end of the holiday weekend. So step into the kitchen for Cooking Brew, where we’ll be exploring how AI is trying to determine what’s for dinner, food trends to look out for next year, how Gen Z is spicing things up, whether unitaskers are worth it, and more. Bon appétit.
-
-https://www.morningbrew.com/issues/cooking-brew</itunes:summary>
     </item>
   </channel>
 </rss>
