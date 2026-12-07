@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Call to account: Nvidia SEC Delay Sparks AI Panic</title>
+      <description>Virtual Drake set a record in the metaverse...
+
+Greetings. As per tradition, the Brew will be handing out the Golden Mug Awards to commemorate the best, the worst, and the most bizarre business stories from 2026.
+
+https://www.morningbrew.com/issues/call-to-account</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-07.m4a" length="11482940" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:15:43</itunes:duration>
+      <itunes:summary>Virtual Drake set a record in the metaverse...
+
+Greetings. As per tradition, the Brew will be handing out the Golden Mug Awards to commemorate the best, the worst, and the most bizarre business stories from 2026.
+
+https://www.morningbrew.com/issues/call-to-account</itunes:summary>
+    </item>
+    <item>
       <title>Holiday Brew: Inside the Trillion Dollar Holiday Machine</title>
       <description>All in a sleigh’s work…
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/a-grill-on-the-hill</description>
 It’s a brand new day. Usually we bring you the news, but today we’ve got some of our own. Our referral program just got revamped to make it easier to get rewarded for sharing the Brew with the people you love (or even that coworker you just kind of tolerate—we don’t mind). The revamp means everyone’s count is back to zero today, so here’s how you get back in the game: refer five friends to our newsletter to earn an exclusive prize you can only get by sharing. See the new prizes and how it works here , or scroll to the bottom of this newsletter.
 
 https://www.morningbrew.com/issues/a-grill-on-the-hill</itunes:summary>
-    </item>
-    <item>
-      <title>Out of pocket: Extreme Discounts and Military AI Power</title>
-      <description>Americans navigate a tricky holiday shopping season...
-
-G’morning. If you spent this weekend putting Christmas lights up, you weren’t too early. And if you haven’t strung any yet, you aren’t too late. This year’s Ipsos poll on the matter found that 28% of respondents planned to decorate between Friday and today, and another 23% will do so between Dec. 1 and Dec. 15. So, there’s still time to be normative.
-
-https://www.morningbrew.com/issues/out-of-pocket</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-11-30.m4a" length="10218431" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:13:59</itunes:duration>
-      <itunes:summary>Americans navigate a tricky holiday shopping season...
-
-G’morning. If you spent this weekend putting Christmas lights up, you weren’t too early. And if you haven’t strung any yet, you aren’t too late. This year’s Ipsos poll on the matter found that 28% of respondents planned to decorate between Friday and today, and another 23% will do so between Dec. 1 and Dec. 15. So, there’s still time to be normative.
-
-https://www.morningbrew.com/issues/out-of-pocket</itunes:summary>
     </item>
   </channel>
 </rss>
