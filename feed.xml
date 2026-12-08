@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Done talking: Why the Tesla SpaceX Merger Collapsed</title>
+      <description>SpaceX and Tesla cut off merger talks...
+
+Goid morning. The New York Times reports that people are intentionally putting typos in their writing to make it clear they’re not AI—which, of course, means that there are now software tools to insert plausible typos for you so you don’t actually have to put real effort into that either. Please rest assured that any typos in this newsletter are unintentional and the result of human error (except that first one, that was a bit).
+
+https://www.morningbrew.com/issues/done-talking</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-08.m4a" length="11162637" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:15:16</itunes:duration>
+      <itunes:summary>SpaceX and Tesla cut off merger talks...
+
+Goid morning. The New York Times reports that people are intentionally putting typos in their writing to make it clear they’re not AI—which, of course, means that there are now software tools to insert plausible typos for you so you don’t actually have to put real effort into that either. Please rest assured that any typos in this newsletter are unintentional and the result of human error (except that first one, that was a bit).
+
+https://www.morningbrew.com/issues/done-talking</itunes:summary>
+    </item>
+    <item>
       <title>Call to account: Nvidia SEC Delay Sparks AI Panic</title>
       <description>Virtual Drake set a record in the metaverse...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/latest</description>
 Season’s greetings. Office holiday party season has arrived, and our thoughts are with all the heads of HR who have to remind everyone that the events are not on international waters where you can do anything without repercussions. Have fun, but keep it classy.
 
 https://www.morningbrew.com/issues/latest</itunes:summary>
-    </item>
-    <item>
-      <title>A grill on the Hill: Nvidia Spy Scandal and AI Safety Pauses</title>
-      <description>Jensen Huang faces Congress...
-
-It’s a brand new day. Usually we bring you the news, but today we’ve got some of our own. Our referral program just got revamped to make it easier to get rewarded for sharing the Brew with the people you love (or even that coworker you just kind of tolerate—we don’t mind). The revamp means everyone’s count is back to zero today, so here’s how you get back in the game: refer five friends to our newsletter to earn an exclusive prize you can only get by sharing. See the new prizes and how it works here , or scroll to the bottom of this newsletter.
-
-https://www.morningbrew.com/issues/a-grill-on-the-hill</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-01.m4a" length="13236782" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:18:07</itunes:duration>
-      <itunes:summary>Jensen Huang faces Congress...
-
-It’s a brand new day. Usually we bring you the news, but today we’ve got some of our own. Our referral program just got revamped to make it easier to get rewarded for sharing the Brew with the people you love (or even that coworker you just kind of tolerate—we don’t mind). The revamp means everyone’s count is back to zero today, so here’s how you get back in the game: refer five friends to our newsletter to earn an exclusive prize you can only get by sharing. See the new prizes and how it works here , or scroll to the bottom of this newsletter.
-
-https://www.morningbrew.com/issues/a-grill-on-the-hill</itunes:summary>
     </item>
   </channel>
 </rss>
