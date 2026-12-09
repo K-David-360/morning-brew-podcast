@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Damning revelations: Smuggled AI Chips and Risky 401ks</title>
+      <description>US charges CEO with smuggling chips to China...
+
+Guten Morgen. Christkindlmarket season is upon us. Here’s your annual reminder that you do not need the commemorative boot mug for your glühwein. You will not use it the rest of the year, and you probably already have too many.
+
+https://www.morningbrew.com/issues/damning-revelations</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-09.m4a" length="11367965" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:15:33</itunes:duration>
+      <itunes:summary>US charges CEO with smuggling chips to China...
+
+Guten Morgen. Christkindlmarket season is upon us. Here’s your annual reminder that you do not need the commemorative boot mug for your glühwein. You will not use it the rest of the year, and you probably already have too many.
+
+https://www.morningbrew.com/issues/damning-revelations</itunes:summary>
+    </item>
+    <item>
       <title>Done talking: Why the Tesla SpaceX Merger Collapsed</title>
       <description>SpaceX and Tesla cut off merger talks...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/reshaping-the-us</description>
 Your Morning Brew Wrapped is here! You opened 315 emails, read 75 stories about how AI is changing things, and 15 about whether Jensen Huang was or was not the CEO of Nvidia that day. Your reading twin is the person one bathroom stall over. You both hop between stories about the data center buildout propping up the US economy and Punch the monkey.
 
 https://www.morningbrew.com/issues/reshaping-the-us</itunes:summary>
-    </item>
-    <item>
-      <title>Warren Buffett dies: Warren Buffett Dies as AI Demands Power</title>
-      <description>The legendary billionaire investor was 96...
-
-Season’s greetings. Office holiday party season has arrived, and our thoughts are with all the heads of HR who have to remind everyone that the events are not on international waters where you can do anything without repercussions. Have fun, but keep it classy.
-
-https://www.morningbrew.com/issues/latest</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-02.m4a" length="4200045" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:05:44</itunes:duration>
-      <itunes:summary>The legendary billionaire investor was 96...
-
-Season’s greetings. Office holiday party season has arrived, and our thoughts are with all the heads of HR who have to remind everyone that the events are not on international waters where you can do anything without repercussions. Have fun, but keep it classy.
-
-https://www.morningbrew.com/issues/latest</itunes:summary>
     </item>
   </channel>
 </rss>
