@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Primed for change: NYC Takes On Amazon's Delivery Model</title>
+      <description>NYC is taking aim at Amazon's deliveries...
+
+Hello there. It’s National Gingerbread House Day, which is lots of fun as long as you don’t happen upon any witches in the woods.
+
+https://www.morningbrew.com/issues/primed-for-change</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-12.m4a" length="7974835" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:10:55</itunes:duration>
+      <itunes:summary>NYC is taking aim at Amazon's deliveries...
+
+Hello there. It’s National Gingerbread House Day, which is lots of fun as long as you don’t happen upon any witches in the woods.
+
+https://www.morningbrew.com/issues/primed-for-change</itunes:summary>
+    </item>
+    <item>
       <title>Ups and downs: The Hidden Fallout of Sports Betting Apps</title>
       <description>Inflation cooled slightly but remained stubbornly high...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/holiday-brew</description>
 Good morning. Are your halls decked? Menorahs lit? If not, don’t fret, because we’re here with a special edition to prep you for the holidays. Below, you’ll find everything you need to know to enrich your holiday season, from a shopping rundown to travel trends to a primer on schools that teach people how to be mall Santas. Nestle up to the fire in your favorite jammies and come celebrate Holiday Brew with us.
 
 https://www.morningbrew.com/issues/holiday-brew</itunes:summary>
-    </item>
-    <item>
-      <title>23 hours a day: 23 Hour Stock Trading and Job Losses</title>
-      <description>The market is embracing the night life...
-
-Here’s a clue: It’s time for our annual Crossword Contest. Once you finish reading the news, check out the Games section at the bottom. US readers can follow the prompts in the special edition Crossword linked there for a chance to win The Brew’s 2027 Daily Games Calendar.
-
-https://www.morningbrew.com/issues/23-hours-a-day</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-05.m4a" length="8821117" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:12:04</itunes:duration>
-      <itunes:summary>The market is embracing the night life...
-
-Here’s a clue: It’s time for our annual Crossword Contest. Once you finish reading the news, check out the Games section at the bottom. US readers can follow the prompts in the special edition Crossword linked there for a chance to win The Brew’s 2027 Daily Games Calendar.
-
-https://www.morningbrew.com/issues/23-hours-a-day</itunes:summary>
     </item>
   </channel>
 </rss>
