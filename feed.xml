@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Last-Minute Gifts Brew: How Gas Station Gifts Won the Holidays</title>
+      <description>A gift guide for procrastinators...
+
+Good morning. We get it—you haven’t had time to shop for gifts yet. Emails need responding to, spreadsheets need spreading, and, oh dear, you haven’t touched your laundry since Warren Buffett died. But it’s not too late to grab a gift so good that it’ll make the recipient feel bad about what they got you. And, in the end, isn’t gift-mogging what the holidays are all about?
+
+https://www.morningbrew.com/issues/latest</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-13.m4a" length="9498327" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:13:00</itunes:duration>
+      <itunes:summary>A gift guide for procrastinators...
+
+Good morning. We get it—you haven’t had time to shop for gifts yet. Emails need responding to, spreadsheets need spreading, and, oh dear, you haven’t touched your laundry since Warren Buffett died. But it’s not too late to grab a gift so good that it’ll make the recipient feel bad about what they got you. And, in the end, isn’t gift-mogging what the holidays are all about?
+
+https://www.morningbrew.com/issues/latest</itunes:summary>
+    </item>
+    <item>
       <title>Primed for change: NYC Takes On Amazon's Delivery Model</title>
       <description>NYC is taking aim at Amazon's deliveries...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/call-to-account</description>
 Greetings. As per tradition, the Brew will be handing out the Golden Mug Awards to commemorate the best, the worst, and the most bizarre business stories from 2026.
 
 https://www.morningbrew.com/issues/call-to-account</itunes:summary>
-    </item>
-    <item>
-      <title>Holiday Brew: Inside the Trillion Dollar Holiday Machine</title>
-      <description>All in a sleigh’s work…
-
-Good morning. Are your halls decked? Menorahs lit? If not, don’t fret, because we’re here with a special edition to prep you for the holidays. Below, you’ll find everything you need to know to enrich your holiday season, from a shopping rundown to travel trends to a primer on schools that teach people how to be mall Santas. Nestle up to the fire in your favorite jammies and come celebrate Holiday Brew with us.
-
-https://www.morningbrew.com/issues/holiday-brew</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-06.m4a" length="10007227" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:13:42</itunes:duration>
-      <itunes:summary>All in a sleigh’s work…
-
-Good morning. Are your halls decked? Menorahs lit? If not, don’t fret, because we’re here with a special edition to prep you for the holidays. Below, you’ll find everything you need to know to enrich your holiday season, from a shopping rundown to travel trends to a primer on schools that teach people how to be mall Santas. Nestle up to the fire in your favorite jammies and come celebrate Holiday Brew with us.
-
-https://www.morningbrew.com/issues/holiday-brew</itunes:summary>
     </item>
   </channel>
 </rss>
