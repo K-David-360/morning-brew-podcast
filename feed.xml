@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Digitally conflicted: California Bans AI From Firing Workers</title>
+      <description>G20 draws world leaders to Miami...and Zoom...
+
+Ope, how are ya? As the long-suffering Minnesota Vikings continue to pull off an impressive season, ’90s post-grunge band Creed has released Cousins’ Creed , a five-track EP of some of its hits, inspired by much-traveled quarterback Kirk Cousins. The Vikings locker room will welcome the soundtrack with arms wide open.
+
+https://www.morningbrew.com/issues/digitally-conflicted</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-14.m4a" length="11764797" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:16:06</itunes:duration>
+      <itunes:summary>G20 draws world leaders to Miami...and Zoom...
+
+Ope, how are ya? As the long-suffering Minnesota Vikings continue to pull off an impressive season, ’90s post-grunge band Creed has released Cousins’ Creed , a five-track EP of some of its hits, inspired by much-traveled quarterback Kirk Cousins. The Vikings locker room will welcome the soundtrack with arms wide open.
+
+https://www.morningbrew.com/issues/digitally-conflicted</itunes:summary>
+    </item>
+    <item>
       <title>Last-Minute Gifts Brew: How Gas Station Gifts Won the Holidays</title>
       <description>A gift guide for procrastinators...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/done-talking</description>
 Goid morning. The New York Times reports that people are intentionally putting typos in their writing to make it clear they’re not AI—which, of course, means that there are now software tools to insert plausible typos for you so you don’t actually have to put real effort into that either. Please rest assured that any typos in this newsletter are unintentional and the result of human error (except that first one, that was a bit).
 
 https://www.morningbrew.com/issues/done-talking</itunes:summary>
-    </item>
-    <item>
-      <title>Call to account: Nvidia SEC Delay Sparks AI Panic</title>
-      <description>Virtual Drake set a record in the metaverse...
-
-Greetings. As per tradition, the Brew will be handing out the Golden Mug Awards to commemorate the best, the worst, and the most bizarre business stories from 2026.
-
-https://www.morningbrew.com/issues/call-to-account</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-07.m4a" length="11482940" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-07</guid>
-      <pubDate>Mon, 07 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:15:43</itunes:duration>
-      <itunes:summary>Virtual Drake set a record in the metaverse...
-
-Greetings. As per tradition, the Brew will be handing out the Golden Mug Awards to commemorate the best, the worst, and the most bizarre business stories from 2026.
-
-https://www.morningbrew.com/issues/call-to-account</itunes:summary>
     </item>
   </channel>
 </rss>
