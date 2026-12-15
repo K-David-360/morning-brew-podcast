@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Going Dutch: Car wash tax breaks and AI panic</title>
+      <description>A chip restriction fight is brewing at the G20...
+
+Congrats! You’ve made it. It’s officially “Let’s circle back in 2027” season.
+
+https://www.morningbrew.com/issues/going-dutch</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-15.m4a" length="10045212" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:13:45</itunes:duration>
+      <itunes:summary>A chip restriction fight is brewing at the G20...
+
+Congrats! You’ve made it. It’s officially “Let’s circle back in 2027” season.
+
+https://www.morningbrew.com/issues/going-dutch</itunes:summary>
+    </item>
+    <item>
       <title>Digitally conflicted: California Bans AI From Firing Workers</title>
       <description>G20 draws world leaders to Miami...and Zoom...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/damning-revelations</description>
 Guten Morgen. Christkindlmarket season is upon us. Here’s your annual reminder that you do not need the commemorative boot mug for your glühwein. You will not use it the rest of the year, and you probably already have too many.
 
 https://www.morningbrew.com/issues/damning-revelations</itunes:summary>
-    </item>
-    <item>
-      <title>Done talking: Why the Tesla SpaceX Merger Collapsed</title>
-      <description>SpaceX and Tesla cut off merger talks...
-
-Goid morning. The New York Times reports that people are intentionally putting typos in their writing to make it clear they’re not AI—which, of course, means that there are now software tools to insert plausible typos for you so you don’t actually have to put real effort into that either. Please rest assured that any typos in this newsletter are unintentional and the result of human error (except that first one, that was a bit).
-
-https://www.morningbrew.com/issues/done-talking</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-08.m4a" length="11162637" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:15:16</itunes:duration>
-      <itunes:summary>SpaceX and Tesla cut off merger talks...
-
-Goid morning. The New York Times reports that people are intentionally putting typos in their writing to make it clear they’re not AI—which, of course, means that there are now software tools to insert plausible typos for you so you don’t actually have to put real effort into that either. Please rest assured that any typos in this newsletter are unintentional and the result of human error (except that first one, that was a bit).
-
-https://www.morningbrew.com/issues/done-talking</itunes:summary>
     </item>
   </channel>
 </rss>
