@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Doom for Disney: Bad Marvel Reviews and Military Raid Bets</title>
+      <description>An analyst thinks ‘Doomsday’ may hurt Disney's stock...
+
+’Tis the season. You’ve made it through the last full week before Christmas. That means corporate law prohibits you from hitting the “create meeting” button next week except to a) inform your direct reports of their bonuses or b) convene an impromptu drum circle. We don’t make the rules, but we hope you’ll follow them.
+
+https://www.morningbrew.com/issues/doom-for-disney</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-19.m4a" length="10321578" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:14:07</itunes:duration>
+      <itunes:summary>An analyst thinks ‘Doomsday’ may hurt Disney's stock...
+
+’Tis the season. You’ve made it through the last full week before Christmas. That means corporate law prohibits you from hitting the “create meeting” button next week except to a) inform your direct reports of their bonuses or b) convene an impromptu drum circle. We don’t make the rules, but we hope you’ll follow them.
+
+https://www.morningbrew.com/issues/doom-for-disney</itunes:summary>
+    </item>
+    <item>
       <title>Frozen like Elsa: Why Nobody Is Buying Houses Right Now</title>
       <description>The housing market doesn't look ready to thaw...
 
@@ -93,40 +110,6 @@ https://www.morningbrew.com/issues/latest</description>
 Good morning. We get it—you haven’t had time to shop for gifts yet. Emails need responding to, spreadsheets need spreading, and, oh dear, you haven’t touched your laundry since Warren Buffett died. But it’s not too late to grab a gift so good that it’ll make the recipient feel bad about what they got you. And, in the end, isn’t gift-mogging what the holidays are all about?
 
 https://www.morningbrew.com/issues/latest</itunes:summary>
-    </item>
-    <item>
-      <title>Primed for change: NYC Takes On Amazon's Delivery Model</title>
-      <description>NYC is taking aim at Amazon's deliveries...
-
-Hello there. It’s National Gingerbread House Day, which is lots of fun as long as you don’t happen upon any witches in the woods.
-
-https://www.morningbrew.com/issues/primed-for-change</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-12.m4a" length="7974835" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:10:55</itunes:duration>
-      <itunes:summary>NYC is taking aim at Amazon's deliveries...
-
-Hello there. It’s National Gingerbread House Day, which is lots of fun as long as you don’t happen upon any witches in the woods.
-
-https://www.morningbrew.com/issues/primed-for-change</itunes:summary>
-    </item>
-    <item>
-      <title>Ups and downs: The Hidden Fallout of Sports Betting Apps</title>
-      <description>Inflation cooled slightly but remained stubbornly high...
-
-Happy Friday. Canada is creating the nation’s first foreign spy agency, Prime Minister Mark Carney announced yesterday.
-
-https://www.morningbrew.com/issues/ups-and-downs</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-11.m4a" length="10499332" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:14:22</itunes:duration>
-      <itunes:summary>Inflation cooled slightly but remained stubbornly high...
-
-Happy Friday. Canada is creating the nation’s first foreign spy agency, Prime Minister Mark Carney announced yesterday.
-
-https://www.morningbrew.com/issues/ups-and-downs</itunes:summary>
     </item>
   </channel>
 </rss>
