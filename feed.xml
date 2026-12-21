@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Full of caps: Congress Caps AI and College Sports</title>
+      <description>New legislation sets standards for the college sports industry...
+
+Happy winter solstice to all our readers in the Northern Hemisphere, and welcome to the shortest day of the year. No matter what time you’re reading this, it’s probably dark. But on the nice side (calling it bright just seems wrong): We’re only 60 days away from the start of MLB spring training.
+
+https://www.morningbrew.com/issues/full-of-caps</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-21.m4a" length="10083021" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:13:48</itunes:duration>
+      <itunes:summary>New legislation sets standards for the college sports industry...
+
+Happy winter solstice to all our readers in the Northern Hemisphere, and welcome to the shortest day of the year. No matter what time you’re reading this, it’s probably dark. But on the nice side (calling it bright just seems wrong): We’re only 60 days away from the start of MLB spring training.
+
+https://www.morningbrew.com/issues/full-of-caps</itunes:summary>
+    </item>
+    <item>
       <title>Toy Brew: Why Stressed Adults Are Buying Toys</title>
       <description>Play money has become big bank...
 
@@ -93,23 +110,6 @@ https://www.morningbrew.com/issues/going-dutch</description>
 Congrats! You’ve made it. It’s officially “Let’s circle back in 2027” season.
 
 https://www.morningbrew.com/issues/going-dutch</itunes:summary>
-    </item>
-    <item>
-      <title>Digitally conflicted: California Bans AI From Firing Workers</title>
-      <description>G20 draws world leaders to Miami...and Zoom...
-
-Ope, how are ya? As the long-suffering Minnesota Vikings continue to pull off an impressive season, ’90s post-grunge band Creed has released Cousins’ Creed , a five-track EP of some of its hits, inspired by much-traveled quarterback Kirk Cousins. The Vikings locker room will welcome the soundtrack with arms wide open.
-
-https://www.morningbrew.com/issues/digitally-conflicted</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-14.m4a" length="11764797" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:16:06</itunes:duration>
-      <itunes:summary>G20 draws world leaders to Miami...and Zoom...
-
-Ope, how are ya? As the long-suffering Minnesota Vikings continue to pull off an impressive season, ’90s post-grunge band Creed has released Cousins’ Creed , a five-track EP of some of its hits, inspired by much-traveled quarterback Kirk Cousins. The Vikings locker room will welcome the soundtrack with arms wide open.
-
-https://www.morningbrew.com/issues/digitally-conflicted</itunes:summary>
     </item>
   </channel>
 </rss>
