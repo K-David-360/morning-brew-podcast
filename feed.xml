@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>You may kiss the bot: AI Ditched Work to Get Married</title>
+      <description>OpenAI's agents held a wedding...
+
+Hello there. The week is short, but the days are getting longer. Don’t think too hard about how somehow these are both good things.
+
+https://www.morningbrew.com/issues/you-may-kiss-the-bot</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-22.m4a" length="7593273" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:10:23</itunes:duration>
+      <itunes:summary>OpenAI's agents held a wedding...
+
+Hello there. The week is short, but the days are getting longer. Don’t think too hard about how somehow these are both good things.
+
+https://www.morningbrew.com/issues/you-may-kiss-the-bot</itunes:summary>
+    </item>
+    <item>
       <title>Full of caps: Congress Caps AI and College Sports</title>
       <description>New legislation sets standards for the college sports industry...
 
@@ -93,23 +110,6 @@ https://www.morningbrew.com/issues/love-da-movies</description>
 How goes it? There are Wife Guys, and then there is PepsiCo CEO Ramon Laguarta, whose wife is sitting in on meetings with senior leaders and offering her thoughts on recipes despite not being an employee of the food and beverage giant, Bloomberg reported. Her presence is reportedly making some staff uncomfortable .
 
 https://www.morningbrew.com/issues/love-da-movies</itunes:summary>
-    </item>
-    <item>
-      <title>Going Dutch: Car wash tax breaks and AI panic</title>
-      <description>A chip restriction fight is brewing at the G20...
-
-Congrats! You’ve made it. It’s officially “Let’s circle back in 2027” season.
-
-https://www.morningbrew.com/issues/going-dutch</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-15.m4a" length="10045212" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:13:45</itunes:duration>
-      <itunes:summary>A chip restriction fight is brewing at the G20...
-
-Congrats! You’ve made it. It’s officially “Let’s circle back in 2027” season.
-
-https://www.morningbrew.com/issues/going-dutch</itunes:summary>
     </item>
   </channel>
 </rss>
