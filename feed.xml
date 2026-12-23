@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Low-key giving slop: Gen Z Rejects AI Media</title>
+      <description>Gen Z backlash to AI content is growing...
+
+Happy Festivus. Today is everyone’s favorite holiday invented by a TV show. So, we’re gathering by the aluminum pole and airing a few of our grievances. They include:
+
+https://www.morningbrew.com/issues/low-key-giving-slop</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-23.m4a" length="8510483" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:11:39</itunes:duration>
+      <itunes:summary>Gen Z backlash to AI content is growing...
+
+Happy Festivus. Today is everyone’s favorite holiday invented by a TV show. So, we’re gathering by the aluminum pole and airing a few of our grievances. They include:
+
+https://www.morningbrew.com/issues/low-key-giving-slop</itunes:summary>
+    </item>
+    <item>
       <title>You may kiss the bot: AI Ditched Work to Get Married</title>
       <description>OpenAI's agents held a wedding...
 
@@ -93,23 +110,6 @@ https://www.morningbrew.com/issues/frozen-like-elsa</description>
 Prepare for takeoff. Today marks the anniversary of the Wright brothers’ first successful heavier-than-air flight in Kitty Hawk, NC. And thanks to their ingenuity, we now get to watch Hamnet on 10-inch screens while holding onto a cup of Sprite for two full hours.
 
 https://www.morningbrew.com/issues/frozen-like-elsa</itunes:summary>
-    </item>
-    <item>
-      <title>Love da movies: AI Banking Panic Meets Dunesday Escapism</title>
-      <description>Theaters brace for record “Dunesday” weekend...
-
-How goes it? There are Wife Guys, and then there is PepsiCo CEO Ramon Laguarta, whose wife is sitting in on meetings with senior leaders and offering her thoughts on recipes despite not being an employee of the food and beverage giant, Bloomberg reported. Her presence is reportedly making some staff uncomfortable .
-
-https://www.morningbrew.com/issues/love-da-movies</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-16.m4a" length="10974276" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:15:01</itunes:duration>
-      <itunes:summary>Theaters brace for record “Dunesday” weekend...
-
-How goes it? There are Wife Guys, and then there is PepsiCo CEO Ramon Laguarta, whose wife is sitting in on meetings with senior leaders and offering her thoughts on recipes despite not being an employee of the food and beverage giant, Bloomberg reported. Her presence is reportedly making some staff uncomfortable .
-
-https://www.morningbrew.com/issues/love-da-movies</itunes:summary>
     </item>
   </channel>
 </rss>
