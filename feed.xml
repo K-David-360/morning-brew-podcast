@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Harry Potter and the Corporate Behemoth: Billion Dollar Bets and Lying AI</title>
+      <description>Skydance needs HBO's new series to be a hit...
+
+’Twas the night before Christmas… and all through the house, everyone was just scrolling, using their mouse. We brought you the Brew this morning with care, but must warn that tomorrow’s inbox will be bare.
+
+https://www.morningbrew.com/issues/harry-potter-and-the-corporate-behemoth</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-24.m4a" length="12578483" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:17:13</itunes:duration>
+      <itunes:summary>Skydance needs HBO's new series to be a hit...
+
+’Twas the night before Christmas… and all through the house, everyone was just scrolling, using their mouse. We brought you the Brew this morning with care, but must warn that tomorrow’s inbox will be bare.
+
+https://www.morningbrew.com/issues/harry-potter-and-the-corporate-behemoth</itunes:summary>
+    </item>
+    <item>
       <title>Low-key giving slop: Gen Z Rejects AI Media</title>
       <description>Gen Z backlash to AI content is growing...
 
@@ -93,23 +110,6 @@ https://www.morningbrew.com/issues/doom-for-disney</description>
 ’Tis the season. You’ve made it through the last full week before Christmas. That means corporate law prohibits you from hitting the “create meeting” button next week except to a) inform your direct reports of their bonuses or b) convene an impromptu drum circle. We don’t make the rules, but we hope you’ll follow them.
 
 https://www.morningbrew.com/issues/doom-for-disney</itunes:summary>
-    </item>
-    <item>
-      <title>Frozen like Elsa: Why Nobody Is Buying Houses Right Now</title>
-      <description>The housing market doesn't look ready to thaw...
-
-Prepare for takeoff. Today marks the anniversary of the Wright brothers’ first successful heavier-than-air flight in Kitty Hawk, NC. And thanks to their ingenuity, we now get to watch Hamnet on 10-inch screens while holding onto a cup of Sprite for two full hours.
-
-https://www.morningbrew.com/issues/frozen-like-elsa</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-17.m4a" length="11320457" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:15:29</itunes:duration>
-      <itunes:summary>The housing market doesn't look ready to thaw...
-
-Prepare for takeoff. Today marks the anniversary of the Wright brothers’ first successful heavier-than-air flight in Kitty Hawk, NC. And thanks to their ingenuity, we now get to watch Hamnet on 10-inch screens while holding onto a cup of Sprite for two full hours.
-
-https://www.morningbrew.com/issues/frozen-like-elsa</itunes:summary>
     </item>
   </channel>
 </rss>
