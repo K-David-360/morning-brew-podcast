@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Golden Mug Awards: How Rogue AI and Nvidia Broke 2026</title>
+      <description>Revealing the biggest stories of 2026...
+
+Good morning. It’s time to see if you got everything you wanted this year. Not from Santa—that sleigh has sailed—but from our annual Golden Mug Awards, which we are revealing live for the first time right now. We tasked you with telling us what the biggest stories of 2026 were in the following categories: business, viral moments, things we lost, and flops. Let’s begin. The envelope, please…
+
+https://www.morningbrew.com/issues/golden-mug-awards</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-26.m4a" length="9827541" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:13:27</itunes:duration>
+      <itunes:summary>Revealing the biggest stories of 2026...
+
+Good morning. It’s time to see if you got everything you wanted this year. Not from Santa—that sleigh has sailed—but from our annual Golden Mug Awards, which we are revealing live for the first time right now. We tasked you with telling us what the biggest stories of 2026 were in the following categories: business, viral moments, things we lost, and flops. Let’s begin. The envelope, please…
+
+https://www.morningbrew.com/issues/golden-mug-awards</itunes:summary>
+    </item>
+    <item>
       <title>Harry Potter and the Corporate Behemoth: Harry Potter Remakes and Cheating AI</title>
       <description>Skydance needs HBO's new series to be a hit...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/toy-brew</description>
 Good morning. With Christmas around the corner, we thought it was a good time to take a closer look at an industry long associated with the holiday season: toys. From the growing “kidult” phenomenon to AI toys creeping everybody out, there’s a lot going on in toy land today. We’ll preview where the biz is heading while also looking back at some of the legendary toys of yesteryear. Load up the Super Soaker and get ready to Bop It!—because it’s time for Toy Brew.
 
 https://www.morningbrew.com/issues/toy-brew</itunes:summary>
-    </item>
-    <item>
-      <title>Doom for Disney: Bad Marvel Reviews and Military Raid Bets</title>
-      <description>An analyst thinks ‘Doomsday’ may hurt Disney's stock...
-
-’Tis the season. You’ve made it through the last full week before Christmas. That means corporate law prohibits you from hitting the “create meeting” button next week except to a) inform your direct reports of their bonuses or b) convene an impromptu drum circle. We don’t make the rules, but we hope you’ll follow them.
-
-https://www.morningbrew.com/issues/doom-for-disney</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-19.m4a" length="10321578" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:14:07</itunes:duration>
-      <itunes:summary>An analyst thinks ‘Doomsday’ may hurt Disney's stock...
-
-’Tis the season. You’ve made it through the last full week before Christmas. That means corporate law prohibits you from hitting the “create meeting” button next week except to a) inform your direct reports of their bonuses or b) convene an impromptu drum circle. We don’t make the rules, but we hope you’ll follow them.
-
-https://www.morningbrew.com/issues/doom-for-disney</itunes:summary>
     </item>
   </channel>
 </rss>
