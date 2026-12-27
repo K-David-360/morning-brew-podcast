@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Predictions Brew: How 2026 Shattered Wall Street Predictions</title>
+      <description>What you thought would come true in 2026…
+
+Good morning. Last year, we asked you to predict what would happen in 2026, and now, as you said in all your meetings last week, we’re circling back in the new year. The only aspect of this predictions review more delightful than seeing what our dear readers thought would happen is feeling nostalgic for a time when any of us thought some of these were plausible questions to ask. Here’s how you expected things to go down on Wall Street, in Silicon Valley, and at movie studios before we ever had a clue. Case in point: We didn’t mention Nvidia once in the survey we sent you last year…
+
+https://www.morningbrew.com/issues/predictions-brew-26</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-27.m4a" length="10258878" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:14:02</itunes:duration>
+      <itunes:summary>What you thought would come true in 2026…
+
+Good morning. Last year, we asked you to predict what would happen in 2026, and now, as you said in all your meetings last week, we’re circling back in the new year. The only aspect of this predictions review more delightful than seeing what our dear readers thought would happen is feeling nostalgic for a time when any of us thought some of these were plausible questions to ask. Here’s how you expected things to go down on Wall Street, in Silicon Valley, and at movie studios before we ever had a clue. Case in point: We didn’t mention Nvidia once in the survey we sent you last year…
+
+https://www.morningbrew.com/issues/predictions-brew-26</itunes:summary>
+    </item>
+    <item>
       <title>Golden Mug Awards: How Rogue AI and Nvidia Broke 2026</title>
       <description>Revealing the biggest stories of 2026...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/full-of-caps</description>
 Happy winter solstice to all our readers in the Northern Hemisphere, and welcome to the shortest day of the year. No matter what time you’re reading this, it’s probably dark. But on the nice side (calling it bright just seems wrong): We’re only 60 days away from the start of MLB spring training.
 
 https://www.morningbrew.com/issues/full-of-caps</itunes:summary>
-    </item>
-    <item>
-      <title>Toy Brew: Why Stressed Adults Are Buying Toys</title>
-      <description>Play money has become big bank...
-
-Good morning. With Christmas around the corner, we thought it was a good time to take a closer look at an industry long associated with the holiday season: toys. From the growing “kidult” phenomenon to AI toys creeping everybody out, there’s a lot going on in toy land today. We’ll preview where the biz is heading while also looking back at some of the legendary toys of yesteryear. Load up the Super Soaker and get ready to Bop It!—because it’s time for Toy Brew.
-
-https://www.morningbrew.com/issues/toy-brew</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-20.m4a" length="10563737" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:14:27</itunes:duration>
-      <itunes:summary>Play money has become big bank...
-
-Good morning. With Christmas around the corner, we thought it was a good time to take a closer look at an industry long associated with the holiday season: toys. From the growing “kidult” phenomenon to AI toys creeping everybody out, there’s a lot going on in toy land today. We’ll preview where the biz is heading while also looking back at some of the legendary toys of yesteryear. Load up the Super Soaker and get ready to Bop It!—because it’s time for Toy Brew.
-
-https://www.morningbrew.com/issues/toy-brew</itunes:summary>
     </item>
   </channel>
 </rss>
