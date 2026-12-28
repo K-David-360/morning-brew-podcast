@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The Annual List of Lists: Havana Strikes and 2026 Pop Culture</title>
+      <description>A roundup of the best stuff that got made in 2026...
+
+Good morning. Before we get into our List of Lists, there’s some breaking news: Early this morning on Truth Social, President Trump announced that the US carried out a “precision strike” against Cuba’s drone and missile program. He said the strike “destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States.” The Trump administration has been intensifying pressure on Cuba for weeks, despite some bipartisan and international concern. Read more on the developing story here .
+
+https://www.morningbrew.com/issues/the-annual-list-of-lists</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-28.m4a" length="9753481" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:13:21</itunes:duration>
+      <itunes:summary>A roundup of the best stuff that got made in 2026...
+
+Good morning. Before we get into our List of Lists, there’s some breaking news: Early this morning on Truth Social, President Trump announced that the US carried out a “precision strike” against Cuba’s drone and missile program. He said the strike “destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States.” The Trump administration has been intensifying pressure on Cuba for weeks, despite some bipartisan and international concern. Read more on the developing story here .
+
+https://www.morningbrew.com/issues/the-annual-list-of-lists</itunes:summary>
+    </item>
+    <item>
       <title>Predictions Brew: How 2026 Shattered Wall Street Predictions</title>
       <description>What you thought would come true in 2026…
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/you-may-kiss-the-bot</description>
 Hello there. The week is short, but the days are getting longer. Don’t think too hard about how somehow these are both good things.
 
 https://www.morningbrew.com/issues/you-may-kiss-the-bot</itunes:summary>
-    </item>
-    <item>
-      <title>Full of caps: Congress Caps AI and College Sports</title>
-      <description>New legislation sets standards for the college sports industry...
-
-Happy winter solstice to all our readers in the Northern Hemisphere, and welcome to the shortest day of the year. No matter what time you’re reading this, it’s probably dark. But on the nice side (calling it bright just seems wrong): We’re only 60 days away from the start of MLB spring training.
-
-https://www.morningbrew.com/issues/full-of-caps</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-21.m4a" length="10083021" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:13:48</itunes:duration>
-      <itunes:summary>New legislation sets standards for the college sports industry...
-
-Happy winter solstice to all our readers in the Northern Hemisphere, and welcome to the shortest day of the year. No matter what time you’re reading this, it’s probably dark. But on the nice side (calling it bright just seems wrong): We’re only 60 days away from the start of MLB spring training.
-
-https://www.morningbrew.com/issues/full-of-caps</itunes:summary>
     </item>
   </channel>
 </rss>
