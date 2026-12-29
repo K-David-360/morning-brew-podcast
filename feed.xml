@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Photos of the Year: Morning Brew 2026 Photos of the Year</title>
+      <description>The images that defined 2026...
+
+Feast your eyes. Today, we’re letting the pictures do the talking. (Well, mostly. Sometimes we can’t help ourselves from making a few puns.) We’ve rounded up the photos that defined 2026 for our annual look back at the year that was. We hope this scroll down memory lane will be more enjoyable than going through your own camera roll and wondering what you were thinking when you put that outfit on to leave the house that time.
+
+https://www.morningbrew.com/issues/photos-of-the-year-2026</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-29.m4a" length="12614414" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:17:16</itunes:duration>
+      <itunes:summary>The images that defined 2026...
+
+Feast your eyes. Today, we’re letting the pictures do the talking. (Well, mostly. Sometimes we can’t help ourselves from making a few puns.) We’ve rounded up the photos that defined 2026 for our annual look back at the year that was. We hope this scroll down memory lane will be more enjoyable than going through your own camera roll and wondering what you were thinking when you put that outfit on to leave the house that time.
+
+https://www.morningbrew.com/issues/photos-of-the-year-2026</itunes:summary>
+    </item>
+    <item>
       <title>The Annual List of Lists: Havana Strikes and 2026 Pop Culture</title>
       <description>A roundup of the best stuff that got made in 2026...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/low-key-giving-slop</description>
 Happy Festivus. Today is everyone’s favorite holiday invented by a TV show. So, we’re gathering by the aluminum pole and airing a few of our grievances. They include:
 
 https://www.morningbrew.com/issues/low-key-giving-slop</itunes:summary>
-    </item>
-    <item>
-      <title>You may kiss the bot: AI Ditched Work to Get Married</title>
-      <description>OpenAI's agents held a wedding...
-
-Hello there. The week is short, but the days are getting longer. Don’t think too hard about how somehow these are both good things.
-
-https://www.morningbrew.com/issues/you-may-kiss-the-bot</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-22.m4a" length="7593273" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:10:23</itunes:duration>
-      <itunes:summary>OpenAI's agents held a wedding...
-
-Hello there. The week is short, but the days are getting longer. Don’t think too hard about how somehow these are both good things.
-
-https://www.morningbrew.com/issues/you-may-kiss-the-bot</itunes:summary>
     </item>
   </channel>
 </rss>
