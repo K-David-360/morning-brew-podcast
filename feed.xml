@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Let the games begin: Why Uncrustables Beat Big Tech</title>
+      <description>It’s time for our annual games edition...
+
+Lemon, it’s Wednesday. But we don’t mean that like it’s a bad thing. In fact, today’s the day for our annual year-end Games Edition. We’re bringing back some old favorites, like Guess the Stock Chart and an annual news quiz, plus some brand-new games for you to enjoy.
+
+https://www.morningbrew.com/issues/let-the-games-begin</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-30.m4a" length="10264209" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:00 -0500</pubDate>
+      <itunes:duration>00:14:03</itunes:duration>
+      <itunes:summary>It’s time for our annual games edition...
+
+Lemon, it’s Wednesday. But we don’t mean that like it’s a bad thing. In fact, today’s the day for our annual year-end Games Edition. We’re bringing back some old favorites, like Guess the Stock Chart and an annual news quiz, plus some brand-new games for you to enjoy.
+
+https://www.morningbrew.com/issues/let-the-games-begin</itunes:summary>
+    </item>
+    <item>
       <title>Photos of the Year: Morning Brew 2026 Photos of the Year</title>
       <description>The images that defined 2026...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/harry-potter-and-the-corporate-behemoth</desc
 ’Twas the night before Christmas… and all through the house, everyone was just scrolling, using their mouse. We brought you the Brew this morning with care, but must warn that tomorrow’s inbox will be bare.
 
 https://www.morningbrew.com/issues/harry-potter-and-the-corporate-behemoth</itunes:summary>
-    </item>
-    <item>
-      <title>Low-key giving slop: Gen Z Rejects AI Media</title>
-      <description>Gen Z backlash to AI content is growing...
-
-Happy Festivus. Today is everyone’s favorite holiday invented by a TV show. So, we’re gathering by the aluminum pole and airing a few of our grievances. They include:
-
-https://www.morningbrew.com/issues/low-key-giving-slop</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-23.m4a" length="8510483" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:11:39</itunes:duration>
-      <itunes:summary>Gen Z backlash to AI content is growing...
-
-Happy Festivus. Today is everyone’s favorite holiday invented by a TV show. So, we’re gathering by the aluminum pole and airing a few of our grievances. They include:
-
-https://www.morningbrew.com/issues/low-key-giving-slop</itunes:summary>
     </item>
   </channel>
 </rss>
