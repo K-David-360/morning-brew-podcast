@@ -10,6 +10,23 @@
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Level Up Brew: Why AI Flattery Kills Personal Growth</title>
+      <description>Setting the growth stage...
+
+Good morning. We spend a lot of time keeping up. In fact, the approximately 364 Morning Brew newsletters we’ve sent to you so far this year are pretty much all about that. Now, on the last day of the year, here’s something a little different.
+
+https://www.morningbrew.com/issues/level-up-brew</description>
+      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2027-01-01.m4a" length="8439468" type="audio/x-m4a" />
+      <guid isPermaLink="false">morning-brew-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 05:30:00 -0500</pubDate>
+      <itunes:duration>00:11:33</itunes:duration>
+      <itunes:summary>Setting the growth stage...
+
+Good morning. We spend a lot of time keeping up. In fact, the approximately 364 Morning Brew newsletters we’ve sent to you so far this year are pretty much all about that. Now, on the last day of the year, here’s something a little different.
+
+https://www.morningbrew.com/issues/level-up-brew</itunes:summary>
+    </item>
+    <item>
       <title>Level Up Brew: How AI Flattery Erodes Human Grit</title>
       <description>Setting the growth stage...
 
@@ -110,23 +127,6 @@ https://www.morningbrew.com/issues/golden-mug-awards</description>
 Good morning. It’s time to see if you got everything you wanted this year. Not from Santa—that sleigh has sailed—but from our annual Golden Mug Awards, which we are revealing live for the first time right now. We tasked you with telling us what the biggest stories of 2026 were in the following categories: business, viral moments, things we lost, and flops. Let’s begin. The envelope, please…
 
 https://www.morningbrew.com/issues/golden-mug-awards</itunes:summary>
-    </item>
-    <item>
-      <title>Harry Potter and the Corporate Behemoth: Harry Potter Remakes and Cheating AI</title>
-      <description>Skydance needs HBO's new series to be a hit...
-
-’Twas the night before Christmas… and all through the house, everyone was just scrolling, using their mouse. We brought you the Brew this morning with care, but must warn that tomorrow’s inbox will be bare.
-
-https://www.morningbrew.com/issues/harry-potter-and-the-corporate-behemoth</description>
-      <enclosure url="https://k-david-360.github.io/morning-brew-podcast/audio/morning-brew-2026-12-25.m4a" length="9000248" type="audio/x-m4a" />
-      <guid isPermaLink="false">morning-brew-2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 05:30:00 -0500</pubDate>
-      <itunes:duration>00:12:19</itunes:duration>
-      <itunes:summary>Skydance needs HBO's new series to be a hit...
-
-’Twas the night before Christmas… and all through the house, everyone was just scrolling, using their mouse. We brought you the Brew this morning with care, but must warn that tomorrow’s inbox will be bare.
-
-https://www.morningbrew.com/issues/harry-potter-and-the-corporate-behemoth</itunes:summary>
     </item>
   </channel>
 </rss>
